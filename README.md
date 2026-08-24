@@ -37,7 +37,7 @@ Linguagens: Python
 ---
 
 ### 📫 Como se conectar comigo:
-- 💼 **LinkedIn:** [linkedin.com/in/seuperfil](../www.linkedin.com/in/mateus-washington-364139206)
+- 💼 **LinkedIn:** www.linkedin.com/in/mateus-washington-364139206
 - 📧 **E-mail:** mateuswashington8788@gmail.com
 
 ---
